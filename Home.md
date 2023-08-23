@@ -98,10 +98,8 @@ Inventory Details: (Everything written below needs to be displayed on the invent
 Need To Do's
 
 	Bosses (unique boss for each world)
-	Blackout function (GM "Dying()" )
 	UI to see backpack in game
 	When The game is complete show the player the stuff they gained and the shards they earned
-	add 10 Items
 	
 	
 
