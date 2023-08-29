@@ -94,12 +94,6 @@ Inventory Details: (Everything written below needs to be displayed on the invent
 	Water levels
 	Food levels
 	Exertion levels (Sleeping)
-
-Need To Do's
-
-	Bosses (unique boss for each world)
-	UI to see backpack in game
-	When The game is complete show the player the stuff they gained and the shards they earned
 	
 	
 
