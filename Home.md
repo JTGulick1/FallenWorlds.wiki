@@ -49,7 +49,7 @@ Important Notes:
 Wave Details:
 	
 	x = starting value (6,7,8) Based off map
-	Math Formula: x + 7
+	Math Formula: (7 +(3 * waveNumber))
 	Boss Round Formula: Current x - 14
 	Boss Rounds Add another boss every 2 times a boss appears
 
